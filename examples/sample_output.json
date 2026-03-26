@@ -1,0 +1,67 @@
+[
+  {
+    "clause_id": "UF-642_GC_Executed-1__5.2.9__47",
+    "contract_id": "UF-642_GC_Executed-1",
+    "contract_type": "GC",
+    "category": "payment",
+    "kpi_links": {
+      "COI": 1.0,
+      "SDI": 1.0,
+      "CFA": 1.0
+    },
+    "analysis_basis": "controlled_rule_checks",
+    "alignment_status": "aligned",
+    "severity": 0.0,
+    "discrepancies": []
+  },
+  {
+    "clause_id": "UF-642_GC_Executed-1__7.1.1__72",
+    "contract_id": "UF-642_GC_Executed-1",
+    "contract_type": "GC",
+    "category": "change_orders",
+    "kpi_links": {
+      "COI": 1.0,
+      "SDI": 1.0,
+      "DF": 1.0
+    },
+    "analysis_basis": "controlled_rule_checks",
+    "alignment_status": "partial",
+    "severity": 0.66,
+    "discrepancies": [
+      {
+        "discrepancy_type": "missing",
+        "severity": 0.66,
+        "kpis": [
+          "COI",
+          "DF"
+        ],
+        "standard_source": "Change governance / notice requirement",
+        "reason": "No explicit approval or notice gate found."
+      }
+    ]
+  },
+  {
+    "clause_id": "UF-642_GC_Executed-1__8.3.1__89",
+    "contract_id": "UF-642_GC_Executed-1",
+    "contract_type": "GC",
+    "category": "schedule",
+    "kpi_links": {
+      "SDI": 1.0,
+      "COI": 1.0
+    },
+    "analysis_basis": "controlled_rule_checks",
+    "alignment_status": "partial",
+    "severity": 0.55,
+    "discrepancies": [
+      {
+        "discrepancy_type": "ambiguous",
+        "severity": 0.55,
+        "kpis": [
+          "SDI"
+        ],
+        "standard_source": "Schedule control requirement",
+        "reason": "Schedule obligations are underspecified."
+      }
+    ]
+  }
+]

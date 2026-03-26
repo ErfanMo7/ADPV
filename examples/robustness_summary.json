@@ -1,0 +1,62 @@
+{
+  "top_k": 3,
+  "kpi_scenarios": {
+    "baseline": {
+      "COI": 0.35,
+      "SDI": 0.3,
+      "CFA": 0.2,
+      "DF": 0.15
+    },
+    "more_schedule": {
+      "COI": 0.3,
+      "SDI": 0.35,
+      "CFA": 0.2,
+      "DF": 0.15
+    },
+    "more_cashflow": {
+      "COI": 0.3,
+      "SDI": 0.25,
+      "CFA": 0.3,
+      "DF": 0.15
+    },
+    "more_disputes": {
+      "COI": 0.3,
+      "SDI": 0.25,
+      "CFA": 0.2,
+      "DF": 0.25
+    },
+    "equal": {
+      "COI": 0.25,
+      "SDI": 0.25,
+      "CFA": 0.25,
+      "DF": 0.25
+    }
+  },
+  "baseline_top_k_ids": [
+    "UF-642_GC_Executed-1__5.2.9__47",
+    "UF-642_GC_Executed-1__7.1.1__72",
+    "UF-642_GC_Executed-1__8.3.1__89"
+  ],
+  "scenario_comparison": {
+    "more_schedule": {
+      "overlap_count": 3,
+      "jaccard_top_k": 1.0,
+      "spearman_all": 1.0
+    },
+    "more_cashflow": {
+      "overlap_count": 3,
+      "jaccard_top_k": 1.0,
+      "spearman_all": 1.0
+    },
+    "more_disputes": {
+      "overlap_count": 3,
+      "jaccard_top_k": 1.0,
+      "spearman_all": 1.0
+    },
+    "equal": {
+      "overlap_count": 3,
+      "jaccard_top_k": 1.0,
+      "spearman_all": 1.0
+    }
+  }
+}

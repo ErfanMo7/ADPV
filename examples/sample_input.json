@@ -1,0 +1,44 @@
+{
+  "clauses": [
+    {
+      "id": "UF-642_GC_Executed-1__5.2.9__47",
+      "contract_id": "UF-642_GC_Executed-1",
+      "contract_type": "GC",
+      "category": "payment",
+      "text": "Owner shall pay certified amounts within 30 days of approved invoice submission.",
+      "kpi_impact_percent": {
+        "COI": 0.62,
+        "SDI": 0.44,
+        "CFA": 0.73,
+        "DF": 0.12
+      }
+    },
+    {
+      "id": "UF-642_GC_Executed-1__7.1.1__72",
+      "contract_id": "UF-642_GC_Executed-1",
+      "contract_type": "GC",
+      "category": "change_orders",
+      "text": "Contractor may proceed with changes based on verbal direction.",
+      "kpi_impact_percent": {
+        "COI": 0.71,
+        "SDI": 0.52,
+        "CFA": 0.21,
+        "DF": 0.49
+      }
+    },
+    {
+      "id": "UF-642_GC_Executed-1__8.3.1__89",
+      "contract_id": "UF-642_GC_Executed-1",
+      "contract_type": "GC",
+      "category": "schedule",
+      "text": "Contractor shall provide updates as requested by the Owner.",
+      "kpi_impact_percent": {
+        "COI": 0.38,
+        "SDI": 0.81,
+        "CFA": 0.14,
+        "DF": 0.18
+      }
+    }
+  ]
+}
+

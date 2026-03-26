@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="260" viewBox="0 0 1400 260">
+  <defs>
+    <style>
+      .box { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; rx: 12; ry: 12; }
+      .txt { font-family: Arial, sans-serif; font-size: 20px; fill: #0f172a; font-weight: 600; }
+      .sub { font-family: Arial, sans-serif; font-size: 14px; fill: #334155; }
+      .arr { stroke: #0f172a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="20" y="70" width="240" height="120"/>
+  <text class="txt" x="140" y="120" text-anchor="middle">Documents</text>
+  <text class="sub" x="140" y="148" text-anchor="middle">unstructured contracts</text>
+
+  <rect class="box" x="300" y="70" width="240" height="120"/>
+  <text class="txt" x="420" y="120" text-anchor="middle">Extraction</text>
+  <text class="sub" x="420" y="148" text-anchor="middle">typed clause records</text>
+
+  <rect class="box" x="580" y="70" width="240" height="120"/>
+  <text class="txt" x="700" y="120" text-anchor="middle">Standards Alignment</text>
+  <text class="sub" x="700" y="148" text-anchor="middle">taxonomy + rule checks</text>
+
+  <rect class="box" x="860" y="70" width="240" height="120"/>
+  <text class="txt" x="980" y="120" text-anchor="middle">KPI Reasoning</text>
+  <text class="sub" x="980" y="148" text-anchor="middle">weighted impact logic</text>
+
+  <rect class="box" x="1140" y="70" width="240" height="120"/>
+  <text class="txt" x="1260" y="120" text-anchor="middle">Outputs</text>
+  <text class="sub" x="1260" y="148" text-anchor="middle">discrepancy + explainability</text>
+
+  <line class="arr" x1="260" y1="130" x2="300" y2="130"/>
+  <line class="arr" x1="540" y1="130" x2="580" y2="130"/>
+  <line class="arr" x1="820" y1="130" x2="860" y2="130"/>
+  <line class="arr" x1="1100" y1="130" x2="1140" y2="130"/>
+</svg>
+
