@@ -1,0 +1,48 @@
+[
+  {
+    "kpi": "Cost Overrun Index",
+    "code": "COI",
+    "description": "Measures the percentage deviation between planned and actual project cost.",
+    "frictions": [
+      "Payment Friction",
+      "Governance Rigidity",
+      "Information Opacity"
+    ]
+  },
+  {
+    "kpi": "Schedule Delay Index",
+    "code": "SDI",
+    "description": "Measures the percentage deviation between planned and actual schedule.",
+    "frictions": [
+      "Dispute Latency",
+      "Payment Friction"
+    ]
+  },
+  {
+    "kpi": "Cash Flow Adequacy",
+    "code": "CFA",
+    "description": "Represents project liquidity and smoothness of payments over time.",
+    "frictions": [
+      "Payment Friction",
+      "Information Opacity"
+    ]
+  },
+  {
+    "kpi": "Dispute Frequency",
+    "code": "DF",
+    "description": "Number and intensity of formal disputes arising during the project.",
+    "frictions": [
+      "Governance Rigidity",
+      "Information Opacity",
+      "Dispute Latency"
+    ]
+  }
+]
+
+
+
+
+
+
+
+

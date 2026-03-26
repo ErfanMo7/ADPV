@@ -1,0 +1,200 @@
+{
+  "standards": [
+    {
+      "id": "FIDIC_Payment_1",
+      "standard_set": "FIDIC",
+      "clause_ref": "14.7",
+      "clause_type": "payment",
+      "title": "Time for Payment",
+      "text": "The Employer shall pay to the Contractor the amount certified in each Payment Certificate within 56 days after the Engineer receives the Statement and supporting documents.",
+      "metadata": {
+        "frictions": ["Payment Friction"],
+        "kpis_impacted": ["COI", "CFA"],
+        "notes": "Baseline FIDIC payment timing clause."
+      }
+    },
+    {
+      "id": "FIDIC_Payment_2",
+      "standard_set": "FIDIC",
+      "clause_ref": "14.3",
+      "clause_type": "payment",
+      "title": "Application for Interim Payment",
+      "text": "The Contractor shall submit a Statement to the Engineer after the end of each month, showing in detail the amounts to which the Contractor considers itself to be entitled.",
+      "metadata": {
+        "frictions": ["Payment Friction", "Information Opacity"],
+        "kpis_impacted": ["CFA"],
+        "notes": "Standard process for monthly pay applications."
+      }
+    },
+    {
+      "id": "FIDIC_Dispute_1",
+      "standard_set": "FIDIC",
+      "clause_ref": "20.2",
+      "clause_type": "dispute",
+      "title": "Claims For Payment and/or Extension of Time",
+      "text": "If the Contractor considers itself to be entitled to any extension of the Time for Completion and/or any additional payment, the Contractor shall give notice to the Engineer, describing the event or circumstance giving rise to the claim.",
+      "metadata": {
+        "frictions": ["Dispute Latency", "Governance Rigidity"],
+        "kpis_impacted": ["SDI", "DF"],
+        "notes": "Standard early-notice requirement to control disputes."
+      }
+    },
+    {
+      "id": "AIA_Payment_1",
+      "standard_set": "AIA",
+      "clause_ref": "A201-9.7.1",
+      "clause_type": "payment",
+      "title": "Progress Payments",
+      "text": "Based upon Applications for Payment submitted to the Architect by the Contractor, the Owner shall make progress payments on account of the Contract Sum to the Contractor as provided in the Contract Documents. The period covered by each Application for Payment shall be one calendar month ending on the last day of the month, or as follows: [specify period].",
+      "metadata": {
+        "frictions": ["Payment Friction"],
+        "kpis_impacted": ["COI", "CFA"],
+        "notes": "AIA standard progress payment clause."
+      }
+    },
+    {
+      "id": "AIA_Payment_2",
+      "standard_set": "AIA",
+      "clause_ref": "A201-9.7.2",
+      "clause_type": "payment",
+      "title": "Retainage",
+      "text": "The Owner may retain from each progress payment a sum not to exceed the amount specified in the Contract Documents, if any, until final payment. The amount retained shall not exceed the percentage specified in the Contract Documents.",
+      "metadata": {
+        "frictions": ["Payment Friction"],
+        "kpis_impacted": ["CFA"],
+        "notes": "AIA standard retainage clause."
+      }
+    },
+    {
+      "id": "AIA_Dispute_1",
+      "standard_set": "AIA",
+      "clause_ref": "A201-15.2",
+      "clause_type": "dispute",
+      "title": "Initial Decision Maker",
+      "text": "Claims, disputes and other matters in question between the parties to this Agreement arising out of or relating to the Contract Documents or the breach thereof shall be referred initially to the Architect for decision.",
+      "metadata": {
+        "frictions": ["Dispute Latency", "Governance Rigidity"],
+        "kpis_impacted": ["SDI", "DF"],
+        "notes": "AIA standard dispute resolution clause."
+      }
+    },
+    {
+      "id": "AIA_Governance_1",
+      "standard_set": "AIA",
+      "clause_ref": "A201-4.2",
+      "clause_type": "governance",
+      "title": "Architect's Authority",
+      "text": "The Architect will have authority to act on behalf of the Owner only to the extent provided in the Contract Documents. The Architect will not have control over, charge of, or responsibility for the construction means, methods, techniques, sequences or procedures, or for safety precautions and programs in connection with the Work.",
+      "metadata": {
+        "frictions": ["Governance Rigidity"],
+        "kpis_impacted": ["COI", "DF"],
+        "notes": "AIA standard architect authority clause."
+      }
+    },
+    {
+      "id": "Consensus_Payment_1",
+      "standard_set": "Consensus",
+      "clause_ref": "C.1.1",
+      "clause_type": "payment",
+      "title": "Payment Terms",
+      "text": "The Owner shall make progress payments to the Contractor based on completed work, as certified by the Project Manager, within 30 days of receipt of a properly submitted Application for Payment. Final payment shall be made within 60 days of Substantial Completion.",
+      "metadata": {
+        "frictions": ["Payment Friction"],
+        "kpis_impacted": ["COI", "CFA"],
+        "notes": "Consensus standard payment terms with shorter timelines."
+      }
+    },
+    {
+      "id": "Consensus_Dispute_1",
+      "standard_set": "Consensus",
+      "clause_ref": "C.2.1",
+      "clause_type": "dispute",
+      "title": "Dispute Resolution",
+      "text": "Any dispute arising under this Agreement shall be resolved through mediation within 30 days, followed by binding arbitration if mediation fails. The parties agree to act in good faith throughout the dispute resolution process.",
+      "metadata": {
+        "frictions": ["Dispute Latency"],
+        "kpis_impacted": ["SDI", "DF"],
+        "notes": "Consensus standard streamlined dispute resolution."
+      }
+    },
+    {
+      "id": "Bespoke_Payment_1",
+      "standard_set": "Bespoke",
+      "clause_ref": "Custom-1",
+      "clause_type": "payment",
+      "title": "Custom Payment Terms",
+      "text": "Payment terms shall be negotiated and specified in the individual contract. This clause serves as a placeholder for project-specific payment arrangements that may deviate from standard forms.",
+      "metadata": {
+        "frictions": ["Payment Friction"],
+        "kpis_impacted": ["COI", "CFA"],
+        "notes": "Bespoke/custom payment clause template."
+      }
+    },
+    {
+      "id": "Bespoke_Governance_1",
+      "standard_set": "Bespoke",
+      "clause_ref": "Custom-2",
+      "clause_type": "governance",
+      "title": "Custom Governance",
+      "text": "Governance and approval processes shall be defined in the project-specific contract documents. This may include custom approval workflows, decision-making structures, or specialized review processes.",
+      "metadata": {
+        "frictions": ["Governance Rigidity"],
+        "kpis_impacted": ["COI", "DF"],
+        "notes": "Bespoke governance clause template."
+      }
+    },
+    {
+      "id": "FIDIC_Governance_1",
+      "standard_set": "FIDIC",
+      "clause_ref": "3.1",
+      "clause_type": "governance",
+      "title": "Engineer's Duties and Authority",
+      "text": "The Engineer shall carry out the duties assigned to him in the Contract. The Engineer may exercise the authority specified in or necessarily to be implied from the Contract.",
+      "metadata": {
+        "frictions": ["Governance Rigidity"],
+        "kpis_impacted": ["COI", "DF"],
+        "notes": "FIDIC standard engineer authority clause."
+      }
+    },
+    {
+      "id": "FIDIC_Information_1",
+      "standard_set": "FIDIC",
+      "clause_ref": "4.20",
+      "clause_type": "information",
+      "title": "Reports",
+      "text": "The Contractor shall submit to the Engineer progress reports monthly, in the form and with the content as stated in the Contract Data, until the completion of all work which is the subject of the Taking-Over Certificate.",
+      "metadata": {
+        "frictions": ["Information Opacity"],
+        "kpis_impacted": ["CFA"],
+        "notes": "FIDIC standard reporting requirement."
+      }
+    },
+    {
+      "id": "AIA_Information_1",
+      "standard_set": "AIA",
+      "clause_ref": "A201-3.2",
+      "clause_type": "information",
+      "title": "Shop Drawings, Product Data and Samples",
+      "text": "The Contractor shall review, approve and submit to the Architect Shop Drawings, Product Data, Samples and similar submittals required by the Contract Documents in accordance with the submittal schedule approved by the Architect or, if there is no approved submittal schedule, with reasonable promptness and in such sequence as to cause no delay in the Work or in the activities of the Owner or separate contractors.",
+      "metadata": {
+        "frictions": ["Information Opacity"],
+        "kpis_impacted": ["CFA"],
+        "notes": "AIA standard submittal requirement."
+      }
+    },
+    {
+      "id": "FIDIC_Schedule_1",
+      "standard_set": "FIDIC",
+      "clause_ref": "8.2",
+      "clause_type": "schedule",
+      "title": "Time for Completion",
+      "text": "The Contractor shall complete the whole of the Works, and each Section (if any), within the Time for Completion for the Works or Section (as the case may be), including achieving the passing of the Tests on Completion, and shall comply with Sub-Clause 10.1 [Taking Over of the Works and Sections].",
+      "metadata": {
+        "frictions": ["Schedule Rigidity"],
+        "kpis_impacted": ["SDI"],
+        "notes": "FIDIC standard time for completion clause."
+      }
+    }
+  ]
+}
+

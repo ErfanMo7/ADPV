@@ -1,0 +1,263 @@
+{
+  "mappings": {
+    "UF-642_GC_Executed-1__1.1__0": {
+      "clause_id": "UF-642_GC_Executed-1__1.1__0",
+      "contract_id": "UF-642_GC_Executed-1",
+      "section_path": [],
+      "primary_category": "Governance/Approvals",
+      "frictions": [
+        "Governance Rigidity"
+      ],
+      "kpis_impacted": [
+        "COI",
+        "DF"
+      ],
+      "mapped_clause_type": "payment",
+      "matched": true,
+      "matched_standard_id": "Bespoke_Payment_1",
+      "matched_standard_set": "Bespoke",
+      "matched_standard_clause_ref": null,
+      "matched_standard_title": null,
+      "confidence": 0.7,
+      "remedy_type": null,
+      "differences": [
+        "The extracted clause does not specify a payment schedule or progress payments.",
+        "The standard clause emphasizes negotiation and customization, while the extracted clause presents a fixed price."
+      ],
+      "raw_mapping": {
+        "matched_standard_id": "Bespoke_Payment_1",
+        "confidence": 0.7,
+        "mapping_rationale": "The extracted clause specifies a fixed price payment structure, which aligns with the concept of custom payment terms that can be negotiated and specified in individual contracts. While it does not explicitly mention progress payments or applications for payment, it fits the bespoke nature of the payment arrangement.",
+        "differences": [
+          "The extracted clause does not specify a payment schedule or progress payments.",
+          "The standard clause emphasizes negotiation and customization, while the extracted clause presents a fixed price."
+        ],
+        "__pipeline_id": "map_standard_payment_v1",
+        "__retrieved_ids": [
+          "Bespoke_Payment_1",
+          "AIA_Payment_1",
+          "FIDIC_Payment_2",
+          "Consensus_Payment_1",
+          "FIDIC_Payment_1"
+        ],
+        "__task": "map_standard",
+        "__clause_type": "payment",
+        "__available_pipelines": [
+          "map_standard_payment_v1"
+        ]
+      },
+      "kpi_scores": {},
+      "coi_score": null
+    },
+    "UF-642_GC_Executed-1__2.1__3": {
+      "clause_id": "UF-642_GC_Executed-1__2.1__3",
+      "contract_id": "UF-642_GC_Executed-1",
+      "section_path": [],
+      "primary_category": "Other",
+      "frictions": [
+        "Information Opacity",
+        "Dispute Latency"
+      ],
+      "kpis_impacted": [
+        "CFA",
+        "COI",
+        "DF",
+        "SDI"
+      ],
+      "mapped_clause_type": "payment",
+      "matched": true,
+      "matched_standard_id": "Bespoke_Payment_1",
+      "matched_standard_set": "Bespoke",
+      "matched_standard_clause_ref": null,
+      "matched_standard_title": null,
+      "confidence": 0.8,
+      "remedy_type": null,
+      "differences": [
+        "The extracted clause does not specify a payment schedule, while the standard clause allows for negotiation of payment terms.",
+        "The extracted clause mentions a fixed price, whereas the standard clause is more general and does not specify a fixed price."
+      ],
+      "raw_mapping": {
+        "matched_standard_id": "Bespoke_Payment_1",
+        "confidence": 0.8,
+        "mapping_rationale": "The extracted clause specifies a fixed price payment structure, which aligns with the concept of custom payment terms that can be negotiated and specified in individual contracts. This indicates a strong semantic similarity despite the lack of a detailed payment schedule.",
+        "differences": [
+          "The extracted clause does not specify a payment schedule, while the standard clause allows for negotiation of payment terms.",
+          "The extracted clause mentions a fixed price, whereas the standard clause is more general and does not specify a fixed price."
+        ],
+        "__pipeline_id": "map_standard_payment_v1",
+        "__retrieved_ids": [
+          "Bespoke_Payment_1",
+          "AIA_Payment_1",
+          "FIDIC_Payment_2",
+          "Consensus_Payment_1",
+          "FIDIC_Payment_1"
+        ],
+        "__task": "map_standard",
+        "__clause_type": "payment",
+        "__available_pipelines": [
+          "map_standard_payment_v1"
+        ]
+      },
+      "kpi_scores": {},
+      "coi_score": null
+    },
+    "UF-642_GC_Executed-1__2.2__4": {
+      "clause_id": "UF-642_GC_Executed-1__2.2__4",
+      "contract_id": "UF-642_GC_Executed-1",
+      "section_path": [],
+      "primary_category": "Payment",
+      "frictions": [
+        "Payment Friction"
+      ],
+      "kpis_impacted": [
+        "CFA",
+        "COI",
+        "SDI"
+      ],
+      "mapped_clause_type": "payment",
+      "matched": true,
+      "matched_standard_id": "AIA_Payment_1",
+      "matched_standard_set": "AIA",
+      "matched_standard_clause_ref": null,
+      "matched_standard_title": null,
+      "confidence": 0.75,
+      "remedy_type": null,
+      "differences": [
+        "The extracted clause does not specify a payment schedule or the process for submitting applications for payment.",
+        "The AIA_Payment_1 clause explicitly mentions the Owner's obligation to make progress payments based on applications submitted to the Architect, which is not detailed in the extracted clause."
+      ],
+      "raw_mapping": {
+        "matched_standard_id": "AIA_Payment_1",
+        "confidence": 0.75,
+        "mapping_rationale": "The extracted clause discusses payment terms related to the Construction Contract Price, which aligns with the concept of progress payments outlined in the AIA_Payment_1 clause. Both clauses focus on the payment process for work performed, although the extracted clause lacks specific details about the application for payment process.",
+        "differences": [
+          "The extracted clause does not specify a payment schedule or the process for submitting applications for payment.",
+          "The AIA_Payment_1 clause explicitly mentions the Owner's obligation to make progress payments based on applications submitted to the Architect, which is not detailed in the extracted clause."
+        ],
+        "__pipeline_id": "map_standard_payment_v1",
+        "__retrieved_ids": [
+          "Bespoke_Payment_1",
+          "FIDIC_Payment_2",
+          "FIDIC_Payment_1",
+          "AIA_Payment_1",
+          "FIDIC_Information_1"
+        ],
+        "__task": "map_standard",
+        "__clause_type": "payment",
+        "__available_pipelines": [
+          "map_standard_payment_v1"
+        ]
+      },
+      "kpi_scores": {},
+      "coi_score": null
+    },
+    "UF-642_GC_Executed-1__2.3__5": {
+      "clause_id": "UF-642_GC_Executed-1__2.3__5",
+      "contract_id": "UF-642_GC_Executed-1",
+      "section_path": [],
+      "primary_category": "Other",
+      "frictions": [
+        "Payment Friction"
+      ],
+      "kpis_impacted": [
+        "CFA",
+        "COI",
+        "SDI"
+      ],
+      "mapped_clause_type": "payment",
+      "matched": true,
+      "matched_standard_id": "Bespoke_Payment_1",
+      "matched_standard_set": "Bespoke",
+      "matched_standard_clause_ref": null,
+      "matched_standard_title": null,
+      "confidence": 0.7,
+      "remedy_type": null,
+      "differences": [
+        "The extracted clause does not specify a payment schedule, while the standard clause indicates that payment terms are to be negotiated.",
+        "The extracted clause does not mention penalties for late payments, which is not addressed in the standard clause either."
+      ],
+      "raw_mapping": {
+        "matched_standard_id": "Bespoke_Payment_1",
+        "confidence": 0.7,
+        "mapping_rationale": "The extracted clause emphasizes the contractor's obligation to provide services in a manner consistent with the contract, which aligns with the flexible nature of the 'Custom Payment Terms' clause that allows for project-specific arrangements. Both clauses lack specific payment schedules or penalties, indicating a similar level of detail.",
+        "differences": [
+          "The extracted clause does not specify a payment schedule, while the standard clause indicates that payment terms are to be negotiated.",
+          "The extracted clause does not mention penalties for late payments, which is not addressed in the standard clause either."
+        ],
+        "__pipeline_id": "map_standard_payment_v1",
+        "__retrieved_ids": [
+          "Bespoke_Payment_1",
+          "FIDIC_Payment_2",
+          "AIA_Payment_1",
+          "Consensus_Payment_1",
+          "FIDIC_Payment_1"
+        ],
+        "__task": "map_standard",
+        "__clause_type": "payment",
+        "__available_pipelines": [
+          "map_standard_payment_v1"
+        ]
+      },
+      "kpi_scores": {},
+      "coi_score": null
+    },
+    "UF-642_GC_Executed-1__2.4__6": {
+      "clause_id": "UF-642_GC_Executed-1__2.4__6",
+      "contract_id": "UF-642_GC_Executed-1",
+      "section_path": [],
+      "primary_category": "Other",
+      "frictions": [
+        "Information Opacity"
+      ],
+      "kpis_impacted": [
+        "CFA",
+        "COI",
+        "DF"
+      ],
+      "mapped_clause_type": "payment",
+      "matched": true,
+      "matched_standard_id": "Bespoke_Payment_1",
+      "matched_standard_set": "Bespoke",
+      "matched_standard_clause_ref": null,
+      "matched_standard_title": null,
+      "confidence": 0.6,
+      "remedy_type": null,
+      "differences": [
+        "The extracted clause does not specify any payment schedule or penalties, while the Bespoke Payment Terms clause is a placeholder for project-specific arrangements.",
+        "The extracted clause focuses on cooperation and communication rather than direct payment terms."
+      ],
+      "raw_mapping": {
+        "matched_standard_id": "Bespoke_Payment_1",
+        "confidence": 0.6,
+        "mapping_rationale": "The extracted clause emphasizes cooperation and communication among parties, which aligns with the flexible nature of the Bespoke Payment Terms clause that allows for negotiation of payment terms. Both clauses lack specific payment schedules or penalties, indicating a focus on collaborative arrangements rather than strict payment conditions.",
+        "differences": [
+          "The extracted clause does not specify any payment schedule or penalties, while the Bespoke Payment Terms clause is a placeholder for project-specific arrangements.",
+          "The extracted clause focuses on cooperation and communication rather than direct payment terms."
+        ],
+        "__pipeline_id": "map_standard_payment_v1",
+        "__retrieved_ids": [
+          "Bespoke_Payment_1",
+          "FIDIC_Payment_2",
+          "AIA_Payment_1",
+          "FIDIC_Payment_1",
+          "FIDIC_Information_1"
+        ],
+        "__task": "map_standard",
+        "__clause_type": "payment",
+        "__available_pipelines": [
+          "map_standard_payment_v1"
+        ]
+      },
+      "kpi_scores": {},
+      "coi_score": null
+    }
+  },
+  "stats": {
+    "total_clauses": 588,
+    "eligible_for_mapping": 5,
+    "processed": 5,
+    "matched": 5,
+    "avg_confidence": 0.71,
+    "kpi_filter": "COI"
+  }
+}

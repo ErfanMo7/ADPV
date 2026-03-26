@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "description": "Smart contract parameters for liquidated damages clause",
+  "properties": {
+    "contract_address": {
+      "type": "string",
+      "description": "Address of the main contract"
+    },
+    "damage_amount_per_day": {
+      "type": "number",
+      "description": "Liquidated damages amount per day"
+    },
+    "grace_period_seconds": {
+      "type": "integer",
+      "description": "Grace period before damages apply"
+    },
+    "max_total_damages": {
+      "type": "number",
+      "description": "Maximum total liquidated damages (if capped)"
+    },
+    "completion_deadline_timestamp": {
+      "type": "integer",
+      "description": "Project completion deadline as Unix timestamp"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+

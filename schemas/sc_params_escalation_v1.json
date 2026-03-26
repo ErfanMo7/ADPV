@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "description": "Smart contract parameters for escalation clause",
+  "properties": {
+    "contract_address": {
+      "type": "string",
+      "description": "Address of the main contract"
+    },
+    "base_price": {
+      "type": "number",
+      "description": "Base contract price"
+    },
+    "adjustment_frequency_seconds": {
+      "type": "integer",
+      "description": "Adjustment frequency in seconds (e.g., 7776000 for quarterly)"
+    },
+    "index_oracle_address": {
+      "type": "string",
+      "description": "Address of oracle providing index values"
+    },
+    "base_rate_bps": {
+      "type": "integer",
+      "description": "Base rate in basis points (e.g., 250 for 2.5%)"
+    },
+    "max_adjustment_bps": {
+      "type": "integer",
+      "description": "Maximum adjustment in basis points (if capped)"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+

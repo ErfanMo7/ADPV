@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "clause_type": {
+      "type": "string",
+      "description": "Type of clause (e.g., 'ld' for liquidated damages)"
+    },
+    "damage_amount": {
+      "type": "number",
+      "description": "Amount of liquidated damages per unit (e.g., per day)"
+    },
+    "calculation_basis": {
+      "type": "string",
+      "description": "Basis for calculation (e.g., 'per_day', 'per_week', 'percentage_of_contract')"
+    },
+    "maximum_damages": {
+      "type": "number",
+      "description": "Maximum total liquidated damages (if capped)"
+    },
+    "grace_period_days": {
+      "type": "integer",
+      "description": "Grace period before damages apply"
+    }
+  },
+  "required": ["clause_type", "damage_amount", "calculation_basis"]
+}
+
+
+
+
+
+
+
+
+
+

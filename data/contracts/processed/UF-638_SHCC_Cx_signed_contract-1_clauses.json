@@ -1,0 +1,600 @@
+{
+  "contract_id": "UF-638_SHCC_Cx_signed_contract-1",
+  "source_file": "data/contracts/raw/UF-638_SHCC_Cx_signed_contract-1.pdf",
+  "clauses": [
+    {
+      "local_id": "1.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "1.1 Services. Consultant is being engaged to perform commissioning services on the Project to ensure that\nparticular building systems are planned, designed, installed, tested, optimized and capable of being operated and\nmaintained to perform in conformity with (i) the Owner’s goals and requirements as expressed in the Facilities\nProgram, (ii) the design professional’s basis of design, and (iii) any additional requirements set forth in the Owner’s\nDesign and Commissioning Services Guide or on Exhibit A. The systems to be commissioned and project-specific\nscope of services to be performed are set forth on Exhibit B. It is understood and agreed that the Builder and\nProfessional on the Project are responsible to Owner for reconciling all design and construction issues, based upon,\nor with, input from the Consultant."
+    },
+    {
+      "local_id": "1.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "1.2 Scheduling of Services. Consultant's services shall be performed as expeditiously as is consistent with\nprofessional skill and care. Consultant shall coordinate the Consultant’s services with the Owner, the Professional\ndesigning, and Builder constructing, the Project, and any other consultants providing services on the Project. The\nConsultant shall develop a schedule to perform its services based on the schedule for the Project. The Consultant\nshall perform its services in accordance with the schedule approved by Owner subject to changes in the overall\nconstruction schedule for Project."
+    },
+    {
+      "local_id": "1.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "1.3 Approval of Authorized Representative. Consultant shall designate a representative authorized to act on\nthe Consultant’s behalf, who shall be subject to Owner’s approval."
+    },
+    {
+      "local_id": "1.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "1.4 Representations. Consultant represents that it is thoroughly familiar with, and understands the\nrequirements of, the Project and is experienced in commissioning. Consultant represents to Owner that Consultant\nhas all necessary architectural and engineering education, skill, knowledge and experience required for the services\nbeing provided hereunder. In addition, Consultant represents that it has all licenses required by the State of Florida\nto perform such services.\nARTICLE 2. DESIGN PHASE SERVICES\nFPC REVISED: JULY 2010 PAGE 1 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nDuring the design phase of the Project, Consultant shall provide for the following services, with project-specific\nscopes, requirements, and modifications set forth in Exhibits A, B, and C:"
+    },
+    {
+      "local_id": "2.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.1 Review and comment on the Owner’s Facilities Program, the Design Professional’s Basis of Design (BOD)\ndocument, and all programming and design submittals including those produced prior to selection of the\nConsultant;"
+    },
+    {
+      "local_id": "2.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.2 Develop and/or complete the formal “Owner’s Project Requirements” (OPR) document using the Owner’s\ntemplate;"
+    },
+    {
+      "local_id": "2.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.3 At each phase of design, review and comment on all narratives, reports, plans, specifications, and other\ndeliverables related to the systems being commissioned for compliance with the Basis of Design (BOD)\ndocument, OPR, UF Design and Construction Standards, industry standards for the facility type, coordination\n& constructability, and LEED certification as set forth in Exhibit B;"
+    },
+    {
+      "local_id": "2.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.4 Review of other work products of the Design Professional related to the systems being commissioned,\nincluding, but not limited to, the Measurement & Verification Plan, Energy Models, and Life Cycle Cost\nAnalyses;"
+    },
+    {
+      "local_id": "2.5",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.5 Make “value engineering” recommendations for improved functionality, efficiency, and/or cost savings (and\nreview of such suggestions proposed by others);"
+    },
+    {
+      "local_id": "2.6",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.6 Participate in design review/reconciliation conferences with the Owner and Design Professionals to clarify\nand resolve review comments as set forth in Exhibit B;"
+    },
+    {
+      "local_id": "2.7",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.7 Maintain OPR as required by ASHRAE Guideline 0-2005 (or latest version) throughout the design phase,\nincluding an updated version of OPR upon reconciliation of design review comments at each stage of design;"
+    },
+    {
+      "local_id": "2.8",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.8 Produce the General Commissioning Requirements Specification, using the Owner’s template, for inclusion\nby the Design Professional in the 60% and 100% Construction Documents, tailoring the template as needed to\nthe Project, the BOD and OPR;"
+    },
+    {
+      "local_id": "2.9",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.9 Recommend long-term operation and maintenance strategies and requirements, to the Owner;"
+    },
+    {
+      "local_id": "2.10",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.10 Along with the Design Professional, develop and coordinate Building Automation System trend parameters to\nbe included in the Construction Documents;"
+    },
+    {
+      "local_id": "2.11",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.11 Coordinate and integrate commissioning activities into the Project construction schedule with the assistance\nof the Builder; and"
+    },
+    {
+      "local_id": "2.12",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.12 Participate in the pre-bid and bidding processes to explain commissioning requirements.\nARTICLE 3. CONSTRUCTION and ACCEPTANCE PHASE SERVICES\nDuring the construction and acceptance phases the Project Consultant shall provide the following services, with\nproject-specific scopes, requirements, and modifications set forth in Exhibits A, B, and C:"
+    },
+    {
+      "local_id": "3.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.1 Maintain the OPR as required by ASHRAE Guideline 0-2005 (or latest version) throughout the construction\n& acceptance phase;"
+    },
+    {
+      "local_id": "3.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.2 Review Builder submittals and shop drawings, coordinating and reconciling review comments with the\nOwner and Design Professional(s) prior to dissemination to the Builder;"
+    },
+    {
+      "local_id": "3.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.3 Develop the project-specific Commissioning Plans (one for M/E/P systems; one for building envelope), Pre-\nFunctional Checklists, and Functional Performance Test procedures;"
+    },
+    {
+      "local_id": "3.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.4 Produce a spreadsheet itemization of all products and equipment that comprise the systems being\nCommissioned, including governing specification section and location by room number or column lines;"
+    },
+    {
+      "local_id": "3.5",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.5 Attend one weekly jobsite meeting per month to review and discuss commissioning and LEED certification\nissues as set forth in Exhibit B;"
+    },
+    {
+      "local_id": "3.6",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.6 Lead onsite “kickoff” meetings – one for M/E/P systems and one for envelope systems – to explain, review,\nand discuss commissioning procedures, roles and responsibilities and purposes, and participate in\ncoordination meetings during construction to further clarify commissioning procedures as set forth in Exhibit\nB;\nFPC REVISED: JULY 2010 PAGE 2 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT"
+    },
+    {
+      "local_id": "3.7",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.7 Coordinate efforts with relevant testing and other quality control measures performed by others, such as\nHVAC Test-And-Balance and materials testing;"
+    },
+    {
+      "local_id": "3.8",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.8 Make field visits and inspections, and provide oversight , of building envelope systems work as set forth in\nExhibit B;"
+    },
+    {
+      "local_id": "3.9",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.9 Modify, as needed, the project-specific Commissioning Plan to reflect changes made to systems and\nequipment during construction, such as those directed by Requests For Information (RFIs) and supplemental\ninstructions by the Design Professional;"
+    },
+    {
+      "local_id": "3.10",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.10 In accordance with the sampling rates outlined in Exhibit B, make field visits and inspections, and provide\noversight, of tests to measure discrete operations (Pre-Functional and Functional Testing) and the\ninteroperability of systems and components (Performance Testing) to verify compliance with the BOD, OPR,\nplans and specifications, Measurement & Verification Plan, and Commissioning Plan;\nNOTE: Re-testing shall incur additional services to be payable directly by the Builder."
+    },
+    {
+      "local_id": "3.11",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.11 Document deficiencies and action items stemming from Functional Performance Tests, plus field inspection\nreports for building envelope observations;"
+    },
+    {
+      "local_id": "3.12",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.12 Recommend acceptance or rejection of systems and/or components based on Functional Performance Test\nresults;"
+    },
+    {
+      "local_id": "3.13",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.13 Provide troubleshooting and diagnostic assistance to the Builder;"
+    },
+    {
+      "local_id": "3.14",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.14 Confirm air-side and water-side systems within variable-controlled HVAC schemes have been optimized;"
+    },
+    {
+      "local_id": "3.15",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.15 Develop a project-specific “Systems Manual” for the Owner, comprised of the documents and elements\noutlined in the General Commissioning Requirements Specification;"
+    },
+    {
+      "local_id": "3.16",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.16 Review final Builder training plans, Operation & Maintenance Manuals, Test-And-Balance reports, Indoor\nAir Quality tests, as-built drawings, finalized products & equipment spreadsheet, and other “closeout”\ndocuments related to the systems being commissioned;"
+    },
+    {
+      "local_id": "3.17",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.17 Produce and distribute Draft Commissioning Report at Substantial Completion;"
+    },
+    {
+      "local_id": "3.18",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.18 Consolidate and provide to Owner all Commissioning-related documents in searchable electronic (PDF)\nformat, including the Systems Manual, OPR, narrative report(s), itemization of products and equipment\ncomprising the systems being commissioned, checklists and field observation reports, FPT results, deficiency\nlog(s), and training-related documents; and"
+    },
+    {
+      "local_id": "3.19",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.19 Develop and execute of a half-day Owner training and orientation session prior to Substantial Completion to\nreview and explain the BOD, OPR, “as built” commissioned building systems, general operation and\nmaintenance of the commissioned systems, troubleshooting guidelines, emergency procedures, energy\nefficiency measures, Measurement & Verification plan, and lessons learned during the construction and\nacceptance phases of commissioning.\nARTICLE 4. POST-OCCUPANCY PHASE SERVICES\nDuring the post-occupancy phase of the Project, Consultant shall provide the following services, with project-\nspecific scopes, requirements, and modifications set forth in Exhibits A, B, and C:"
+    },
+    {
+      "local_id": "4.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.1 Upload LEED-required Commissioning documents to the U.S. Green Building Council website no later than"
+    },
+    {
+      "local_id": "30",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "30 days after Substantial Completion;"
+    },
+    {
+      "local_id": "4.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.2 Make quarterly inspections and/or testing of commissioned building systems throughout the period of time\nset forth in Exhibit A, including, but not limited to, “off-season” performance tests of the HVAC system;"
+    },
+    {
+      "local_id": "4.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.3 Analyze building performance parameters – such as HVAC trending data – compared to the BOD, OPR,\nMeasurement & Verification Plan, and energy model baseline and projections;"
+    },
+    {
+      "local_id": "4.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.4 Conduct interviews with Owner’s staff, plus reviews of occupant surveys, to confirm proper operation and\nmaintenance and to discover or fully understand concerns and difficulties with commissioned building\nsystems;"
+    },
+    {
+      "local_id": "4.5",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.5 Track issues, discrepancies, and other problems with commissioned building systems through resolution;\nFPC REVISED: JULY 2010 PAGE 3 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT"
+    },
+    {
+      "local_id": "4.6",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.6 Finalize the OPR to account for post-construction adjustments and modifications; and"
+    },
+    {
+      "local_id": "4.7",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "4.7 Produce and distribute a Final Commissioning Report at the conclusion of the post-occupancy phase to\ndocument the results of commissioning.\nARTICLE 5. PAYMENT"
+    },
+    {
+      "local_id": "5.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "5.1 Payments. The Owner agrees to pay the Consultant, as compensation for the Consultant's services, in the\namount set forth on Exhibit A. Additional services, if required, shall be based on the rates set forth on Exhibit A."
+    },
+    {
+      "local_id": "5.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "5.2 Schedule for Payment. Consultant shall be paid based on the achievement of milestones, in accordance\nwith Exhibit A, attached hereto and incorporated herein by reference. Upon achievement of each milestone,\nConsultant shall submit an Application for Payment with appropriate back-up documentation. Undisputed payments\nowed shall be paid by Owner within thirty (30) days of receipt of a complete Application for Payment. Applications\nfor Payment shall be submitted in detail sufficient to allow a proper pre-audit and post-audit thereof."
+    },
+    {
+      "local_id": "5.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "5.3 Vendor Ombudsman. A Vendor Ombudsman has been established within the owner’s office of Finance\nand Administration. The duties of this office include acting as an advocate for vendors who may be experiencing\nproblems in obtaining timely payment(s) from the owner. The Vendor Ombudsman may be contacted at 352-392-\n1241."
+    },
+    {
+      "local_id": "5.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "5.4 Records. Accounting records of the Consultant and any sub-consultants it may engage pursuant hereto\npertaining to this Project shall be kept in accordance with generally accepted accounting principles and shall be\navailable to the Owner or the Owner's authorized representative at mutually convenient times."
+    },
+    {
+      "local_id": "5.5",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "5.5 Reimbursable Expenses. Costs for travel, reproduction, and other miscellaneous needs shall be included in\nthe lump sum fee and shall not be directly reimbursed.\nARTICLE 6. TERMINATION"
+    },
+    {
+      "local_id": "6.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "6.1 Termination/Default by Consultant. If the Consultant defaults by failing to substantially perform, in\naccordance with the terms of this Agreement, as reasonably determined by Owner, the Owner may give written\nnotice to the Consultant (i) terminating this Agreement effective seven (7) calendar days from the date of notice; or\n(ii) setting forth the nature of the default and requesting the Consultant initiate cure within seven (7) calendar days\nfrom the date of notice. At any time thereafter, if the Consultant fails to initiate cure upon the request of the Owner\nand continue such cure until complete, the Owner may give notice to the Consultant of immediate termination. If\nthe Owner terminates this Agreement pursuant to this section, and it is subsequently determined by a court of\ncompetent jurisdiction that the Consultant was not in default, then in such even said termination shall be deemed a\ntermination for convenience as set forth in Section 6.3."
+    },
+    {
+      "local_id": "6.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "6.2 Termination/Default by Owner. If the Owner defaults by failing to substantially perform in accordance\nwith the terms of this Agreement, the Consultant shall give written notice to the Owner setting forth the nature of the\ndefault and requesting cure within seven (7) calendar days from the date of notice. If the Owner fails to cure within\nseven (7) calendar days from the date of notice Consultant may give notice to the Owner of immediate termination."
+    },
+    {
+      "local_id": "6.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "6.3 Other Termination or Suspension by Owner. The Owner may at any time give written notice to the\nConsultant terminating this Agreement or suspending the Project, in whole or in part, for the Owner’s convenience\nand without cause. If the Owner terminates this Agreement or suspends the Project, the Consultant shall\nimmediately reduce its staff, services and outstanding commitment in order to minimize the cost of termination or\nsuspension."
+    },
+    {
+      "local_id": "6.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "6.4 Payment After Termination/Suspension. If the Agreement is terminated by the Owner pursuant to Section\n6.1, no further payment shall be made to the Consultant until completion of the Project. At such time, the\nConsultant’s compensation shall, at Owner’s option, be calculated on the basis of services actually performed and\nexpenses actually incurred prior to the effective termination date, or (ii) on the basis of the payment terms set forth\nelsewhere herein. In either case, the Consultant’s compensation shall be reduced by all costs and damages incurred\nby Owner as a result of the default of Consultant. If the Agreement is (i) terminated by the Consultant pursuant to\nSection 6.2; (ii) terminated by the Owner pursuant to Section 6.3; or (iii) suspended more than ninety (90) days by\nFPC REVISED: JULY 2010 PAGE 4 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nthe Owner pursuant to Section 6.3, the Consultant’s compensation shall be calculated on the basis of services\nactually performed and expenses actually incurred prior to the effective termination or suspension date and\nreasonable costs associated with the termination or suspension.\nARTICLE 7. INDEMNITY"
+    },
+    {
+      "local_id": "7.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "7.1 To the extent permitted by law, Consultant shall indemnify and hold Owner and its officers, employees and\ntrustees harmless from any and all claims, liability, damages, loss, cost and expense of every type whatsoever\nincluding, without limitation, attorneys' fees and expenses, in connection with Consultant's performance of this\nAgreement to the extent caused by the negligent acts or omissions, recklessness, or intentional wrongful misconduct\nof Consultant or anyone for whose acts or omissions Consultant may be liable. This indemnification shall survive\nthe expiration or earlier termination of this Agreement.\nARTICLE 8. MEDIATION OF DISPUTES"
+    },
+    {
+      "local_id": "8.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "8.1 As a condition precedent to any party filing legal or equitable action for a claim arising out of or related to\nthis Agreement, the parties shall submit the dispute to mediation pursuant to the American Arbitration Association\nConstruction Industry Mediation Rules currently in effect. Either party may file a written request for mediation with\nthe American Arbitration Association and serve a copy on the other party. The mediation shall be concluded within\nsixty (60) days of the request, unless otherwise agreed or ordered by the court. Any legal or equitable proceedings\nshall be stayed pending conclusion of the mediation. The parties shall share the mediator’s fee and other\nadministrative costs of the mediation equally. The mediation shall be held in Alachua County, Florida, unless the\nparties agree upon another location. Agreements reached in mediation shall be enforceable in any court of\ncompetent jurisdiction as settlement agreements. To the extent permitted by law, the mediation proceedings shall be\nconfidential and privileged form disclosure in any subsequent proceedings as settlement discussions.\nARTICLE 9. OWNERSHIP OF DOCUMENTS"
+    },
+    {
+      "local_id": "9.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "9.1 The plans, specifications and other documents prepared by the Consultant for this Project are instruments\nof the Consultant’s service for use solely with respect to this Project, except as may be expressly permitted herein.\nThe Consultant shall be deemed the author of these documents and shall retain all common law, statutory and other\nreserved rights, including the copyright. The Owner shall be permitted to retain copies, including any electronic\nformat and reproducible copies, of the Consultant’s plan, Specifications and other documents and may use the same,\nwithout compensation to the Consultant, as may be necessary or desirable in the operation, maintenance,\nconstruction and renovation of the Project and the remainder of Owner’s campus, including, without limitation,\nadditions or renovations to this Project and submittals or distribution of the same to meet official regulatory\nrequirements or other similar\nrequirements, provided in no event may the Owner use the Consultant’s plan, Specifications or other documents in\nthe construction of a new facility unless agreed to in writing by the Consultant. The Consultant may only use\ndocuments or other materials it prepares in connection with this Agreement in advertising or promotional materials\n(other than proprietary or confidential information) with Owner’s written consent.\nARTICLE 10. MISCELLANEOUS"
+    },
+    {
+      "local_id": "10.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the\nState of Florida without regard to its choice of laws provisions and venue shall lie in the courts in Alachua County,\nFlorida."
+    },
+    {
+      "local_id": "10.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.2 Successors & Assigns. The Owner and Consultant, respectively, bind themselves, their partners,\nsuccessors, assigns and legal representatives to the other party to this Agreement and to the partners, successors,\nassigns and legal representatives of such other party with respect to all covenants of this Agreement. Consultant\nshall not assign this Agreement without the written consent of Owner."
+    },
+    {
+      "local_id": "10.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.3 Integrated Agreement. This Agreement represents the entire and integrated agreement between the\nOwner and Consultant and supersedes all prior negotiations, representations or agreements, either written or oral.\nThis Agreement may be amended only by written instrument signed by both Owner and Consultant.\nFPC REVISED: JULY 2010 PAGE 5 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT"
+    },
+    {
+      "local_id": "10.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.4 No Third Party Relationships. Nothing contained in this Agreement shall create a contractual relationship\nwith or a cause of action in favor of a third party against either the Owner or Consultant."
+    },
+    {
+      "local_id": "10.5",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.5 Contingency Fees. The Consultant represents and warrants that the Consultant has not employed or retained\nany entity or person (other than a bona fide employee working solely for the Consultant) to solicit or secure this\nAgreement, and that the Consultant has not paid or agreed to pay any entity or person (other than a bona fide\nemployee working solely for the Consultant) any fee, commission, percentage, gift, or any other consideration\ncontingent upon or resulting from the award or making of this Agreement."
+    },
+    {
+      "local_id": "10.6",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.6 Factual Unit Costs. Pursuant to 287.055(5)(a), Florida Statutes, the Consultant certifies that all factual unit\ncosts supporting the fees specified in this Agreement are accurate, complete and current at the time of negotiations;\nand that any other factual unit costs that may be furnished the Owner in the future to support any additional fees that\nmay be authorized will also be accurate and complete. The fees specified in this Agreement and any additional fees\nthat may be authorized in the future shall be adjusted to exclude any significant sums if the Owner determines such\namounts were originally included due to inaccurate, incomplete, or non-current factual unit costs."
+    },
+    {
+      "local_id": "10.7",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.7 Public Records. This Agreement may be unilaterally canceled by the Owner if the Consultant or any sub-\nconsultants refuse to allow public access to all documents, papers, letters, or other material subject to the provisions\nof Chapter 119, Florida Statutes, which are made or received by the Consultant or its consultants in conjunction with\nthis Agreement."
+    },
+    {
+      "local_id": "10.8",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.8 Appropriations. The State of Florida's performance and obligation to pay under this Agreement is\ncontingent upon an annual appropriation by the Legislature."
+    },
+    {
+      "local_id": "10.9",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.9 Convicted Vendor List. Consultant represents and warrants that it is not on the convicted vendor list for a\npublic entity crime committed within the past thirty six (36) months. The Consultant further represents and warrants\nthat it will neither utilize the services of, nor contract with, any supplier, subcontractor, or consultant for an amount\nin excess of $15,000.00 in connection with this Project if such supplier, subcontractor or consultant is on the\nconvicted vendor list for a public entity crime committed within the past thirty six (36) months."
+    },
+    {
+      "local_id": "10.10",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.10 No Waiver. Owner’s review or approval of any submittals by Consultant shall be solely for the purpose of\ndetermining whether the same are generally consistent with Owner’s requirements. No such review, inspection, or\napproval by Owner shall relieve Consultant of its responsibility for the performance of its obligations under this\nAgreement. Payment by Owner pursuant hereto shall not constitute a waiver of any of Owner’s rights under this\nAgreement or at law, and Consultant expressly accepts the risk that defects in its performance, if any, may not be\ndiscovered until after payment, including final payment, is made by Owner."
+    },
+    {
+      "local_id": "10.11",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.11 Exhibits. All exhibits referenced herein are attached hereto and incorporated herein by reference."
+    },
+    {
+      "local_id": "10.12",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.12 Throughout the Project, Consultant shall carry insurance as prescribed herein at the Consultant's own\nexpense. All insurance policies shall be with a company or companies lawfully authorized to do business in Florida,\nand with an A.M. Best Rating of no less than A/XII. All insurance policies shall be issued and countersigned by duly\nauthorized representatives of such companies and shall be written on ISO standard forms or their equivalents."
+    },
+    {
+      "local_id": "10.12.1",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.12.1 Consultant shall carry blanket professional liability insurance with a coverage amount of\nOne Million and No/100 Dollars ($1,000,000.00). The policy retroactive date will coincide with or\nprecede the start of services being provided hereunder (including subsequent policies purchased as\nrenewals or replacements)."
+    },
+    {
+      "local_id": "10.12.2",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.12.2 Consultant shall carry policies covering General Liability ($1 million), Automotive\nLiability ($1 million), and Worker’s Compensation per the requirements of Chapter 440 of the Florida\nStatutes."
+    },
+    {
+      "local_id": "10.12.3",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.12.3 Insurance policies shall require that the insurer shall provide at least thirty (30) calendar\ndays written notice to Owner if a policy is to be canceled, modified, or the coverage thereunder\nreduced before the expiration date thereof. Consultant shall provide Owner with a copy of\nendorsement(s) to the policies evidencing the same.\nFPC REVISED: JULY 2010 PAGE 6 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT"
+    },
+    {
+      "local_id": "10.12.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "10.12.4 Consultant shall provide proof of insurance coverage within thirty (30) calendar days of\nthe execution date of this Agreement and, thereafter, within thirty (30) calendar days after coverage is\nrenewed or upon Owner’s request.\nTHE REMAINDER OF THIS PAGE IS INTENTIONALLY LEFT BLANK.\nFPC REVISED: JULY 2010 PAGE 7 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\n8/27/2020 | 10:23 AM EDT\n8/25/2020 | 2:46 PM EDT 8/25/2020 | 1:54 PM EDT\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nEXHIBIT A\nPROJECT INFORMATION, ADDITIONAL REQUIREMENTS, PAYMENT SCHEDULE,\nADDITIONAL SERVICES RATES\nGeneral Project Information\nUF Project No.: UF-638\nUF Project Name: Student Health Care Center Phase II\nLocation / Address: Main Campus of the University of Florida\nProgram: Approved Facilities Program Dated July 2019\nEstimated construction cost: $ 18,500,000\nEstimated total gross square feet: 47,000 GSF\nSchedule: Design Phase from April, 2020 to May, 2021\nConstruction Phase from November, 2020 to April, 2022\nPost-Occupancy Phase from April, 2022 to April 2023\nSection 1.1: Additional Requirements: None\nSection 4.2: Post-Occupancy period of service: (one year) following Substantial\nCompletion Section 5.1 and 5.2: Payment Amount: $ 124,608.00\nDESIGN PHASE FEE"
+    },
+    {
+      "local_id": "201",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "201 OPR Review/Maintenance $ 1,829.00"
+    },
+    {
+      "local_id": "202",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "202 BOD Review $ 1,836.00"
+    },
+    {
+      "local_id": "203",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "203 DD & Energy Model Review Comments $ 4,427.00"
+    },
+    {
+      "local_id": "204",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "204 60% CD Review Comments $ 8,145.00"
+    },
+    {
+      "local_id": "205",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "205 100% CD Review $ 9,517.00"
+    },
+    {
+      "local_id": "206",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "206 Conformed Documents & Energy Model Review Comments $ 2,500.00"
+    },
+    {
+      "local_id": "207",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "207 Submit Commissioning Specification $ 750.00\nCONSTRUCTION/ACCEPTANCE PHASE"
+    },
+    {
+      "local_id": "501",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "501 Submit Cx Plan $2,250.00"
+    },
+    {
+      "local_id": "502",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "502 Submittals Review $4,850.00"
+    },
+    {
+      "local_id": "503",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "503 Cx Construction Inspection (MEP) $16,200.00"
+    },
+    {
+      "local_id": "504",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "504 Cx Construction Inspection (Envelope) $10,000.00"
+    },
+    {
+      "local_id": "505",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "505 Cx Testing (Envelope) $6,750.00"
+    },
+    {
+      "local_id": "506",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "506 Submit Pre-Functional Test (MEP) $6,650.00"
+    },
+    {
+      "local_id": "507",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "507 Submit Functional Performance Test (MEP) $10,500.00"
+    },
+    {
+      "local_id": "508",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "508 Acceptance Phase Testing (MEP) $18,600.00"
+    },
+    {
+      "local_id": "509",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "509 Submit Final Cx Report $ 4,500.00"
+    },
+    {
+      "local_id": "510",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "510 Submit System Manual $4,950.00\nPOST-CONSTRUCTION PHASE"
+    },
+    {
+      "local_id": "701",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "701 Quarter 1 Inspection $1,700.00"
+    },
+    {
+      "local_id": "702",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "702 Quarter 2 Inspection $1,700.00"
+    },
+    {
+      "local_id": "703",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "703 Quarter 3 Inspection $1,700.00"
+    },
+    {
+      "local_id": "704",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "704 Quarter 4 Inspection $1,700.00"
+    },
+    {
+      "local_id": "705",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "705 10 Month Warranty Review (Envelope) $3,554.00\nTOTAL FEES (LUMP SUM) $ 124,608.00\n1. Payments to be made quarterly throughout the period of Post-Occupancy service.\nFPC REVISED: JULY 2010 PAGE 9 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nSection 5.1: Additional Services shall be based on the following hourly rates:\nSTAFF - MEP HOURLY RATE\nPrincipal Engineers (Project Director) $ 200.00\nRegistered Engineers (Project Manager) $ 150.00\nGraduate Engineers (Project Designer) $ 125.00\nClerical Support $ 85.00\nCx Specialist $ 125.00\nFPC REVISED: JULY 2010 PAGE 10 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nEXHIBIT B\nBUILDING SYSTEMS TO BE COMMISSIONED AND PROJECT-SPECIFIC SCOPE OF SERVICES\nSYSTEM CONSULTANT\nYes No Mechanical 1 Moses & Associates, Inc.\nYes No Plumbing 2 Moses & Associates, Inc.\nYes No Fire Protection N/A\nYes No Electrical 3 Moses & Associates, Inc.\nYes No Building Envelope 4 Gale & Associates\nYes No Building Automation Systems 5 Moses & Associates, Inc.\nYes No Security and Access Control N/A\nYes No Process Systems 6 N/A\nYes No Cleanroom (Certification) N/A\nYes No Cleanroom (Validation) N/A\nYes No other N/A\nSystems Notes\n1. Including steam/condensate and/or heating hot water systems, air handling systems, energy recovery devices and other\nenergy-efficient equipment, and related support equipment (drives, pumps, terminal units, etc.)\n2. Domestic hot water\n3. Including lighting and lighting controls, emergency power and grounding systems, and system components, such as\ntransformers, main switchgear, motors, and drives\n4. Including roofing, masonry, glazing systems, water and vapor barriers, flashings, glazing, and other exterior “skin” products\n5. Including all controls and monitoring & reporting systems, plus verification of metering functionality and proper integration\nwith BAS\n6. Including RO/DI water, process vacuum, clean dry air, process cooling water, acid waste neutralization, solvent waste\ncollection, gaseous nitrogen, etc.\nDESIGN PHASE SERVICES"
+    },
+    {
+      "local_id": "2.4",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.4 LEED Certification. UF will NOT be pursuing LEED certification for this project. The plan is\nto pursue Well Certification with a target of Gold."
+    },
+    {
+      "local_id": "2.7",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "2.7 Design Review/Reconciliation Conferences. Up to five (5) conferences.\nCONSTRUCTION AND ACCEPTANCE PHASE SERVICES"
+    },
+    {
+      "local_id": "3.5",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.5 Jobsite Meetings. Up to twelve (12) meetings."
+    },
+    {
+      "local_id": "3.6",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.6 Kickoff/Coordination Meetings. Up to two (2) meetings."
+    },
+    {
+      "local_id": "3.8",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.8 Building Envelope inspections. Waterproofing: up to three (3) site visits\nWall Systems, including masonry: up to three (3) site visits\nGlazing Systems: up to two (2) site visits\nRoofing Systems: up to five (5) site visits\nFPC REVISED: JULY 2010 PAGE 11 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nEXHIBIT B CONTINUED\nBUILDING SYSTEMS TO BE COMMISSIONED AND PROJECT-SPECIFIC SCOPE OF SERVICES"
+    },
+    {
+      "local_id": "3.10",
+      "clause_type": "unknown",
+      "section_path": [],
+      "text": "3.10 FPT Sampling Rates.\nComponent Sampling Rate\nHVAC Systems\nAir handling units 100 %\nExhaust fans 100 %\nSupply air fans 100 %\nEnergy recovery units 100 %\nVAV boxes 100 %\nFan coil units 100 %\nDuctwork 25 %\nHeat exchangers 100 %\nPumps 100 %\nMeters 100 %\nBAS graphics, reporting 100 %\nTest & Balance verification 25 %\nPlumbing Systems\nDomestic hot water pump 100 %\nDomestic hot water outlets 50 %\nElectrical & Security Systems\nLighting controls 100 %\nSwitchgear, transformers 100 %\nGenerator and associated transfer switches 100 %\n{Other Systems}\nReview Life Cycle Cost Analysis and Energy 100 %\nModel\nRe-inspections of systems as necessary\nFPC REVISED: JULY 2010 PAGE 12 OF 13\nDocuSign Envelope ID: A1C5D0BE-947D-49BD-BB75-8BA81C7DA0DC\nAGREEMENT BETWEEN OWNER AND COMMISSIONING AGENT\nEXHIBIT C\nMODIFICATIONS\nCOMMISSIONING SERVICES EXCLUSIONS:\n1. Code compliance design review by Owner (UF EH&S).\n2. Code compliance adherence during construction by Owner (UF EH&S) and State Fire Marshal.\n3. Indoor Air Quality (IAQ or IEQ) testing by Owner.\n4. Voice/data cabling “commissioning” by contractor and Owner (UF OIT or HealthNet).\n5. Energy Model and/or Life Cycle Cost Analysis by Professional (A/E).\n6. Threshold inspection – if required – by others.\n7. Materials testing by contractor.\n8. Pre-Functional, Functional, and Performance Tests will be conducted by the contractor and its subs … the CxA\nobserves, records, verifies compliance/performance, and assists with troubleshooting\n9. Test & Balance by the Builder\n10. A “paperless” approach will be employed for submittals and most other documents\n11. Envelope service do not include provision of scaffolding, lifts or ladders greater than 8 feet. Access to the test\nspecimen will be provided by the general contractor.\n12. Cx to work with CM directly on costs associated with any reinspection of the functional testing.\n“No further Modifications”\nFPC REVISED: JULY 2010 PAGE 13 OF 13"
+    }
+  ]
+}

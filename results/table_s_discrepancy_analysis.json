@@ -1,0 +1,38 @@
+{
+  "missing": {
+    "num_clauses": 343,
+    "avg_severity": 0.72,
+    "dominant_kpi": "CFA",
+    "high_severity_share": 100.0,
+    "kpi_percentages": {
+      "COI": 29.0,
+      "SDI": 61.7,
+      "CFA": 98.6,
+      "DF": 10.7
+    }
+  },
+  "weaker": {
+    "num_clauses": 35,
+    "avg_severity": 0.69,
+    "dominant_kpi": "CFA",
+    "high_severity_share": 97.1,
+    "kpi_percentages": {
+      "COI": 14.3,
+      "SDI": 60.0,
+      "CFA": 94.3,
+      "DF": 14.3
+    }
+  },
+  "ambiguous": {
+    "num_clauses": 12,
+    "avg_severity": 0.65,
+    "dominant_kpi": "CFA",
+    "high_severity_share": 100.0,
+    "kpi_percentages": {
+      "COI": 25.0,
+      "SDI": 33.3,
+      "CFA": 83.3,
+      "DF": 50.0
+    }
+  }
+}

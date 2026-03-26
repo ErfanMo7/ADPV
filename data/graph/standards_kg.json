@@ -1,0 +1,494 @@
+{
+  "nodes": [
+    {
+      "id": "FIDIC_Payment_1",
+      "type": "Clause",
+      "label": "Time for Payment",
+      "properties": {
+        "clause_type": "payment",
+        "clause_ref": "14.7"
+      }
+    },
+    {
+      "id": "standard_FIDIC",
+      "type": "Standard Family",
+      "label": "FIDIC",
+      "properties": {}
+    },
+    {
+      "id": "friction_Payment Friction",
+      "type": "Friction",
+      "label": "Payment Friction",
+      "properties": {}
+    },
+    {
+      "id": "kpi_COI",
+      "type": "KPI",
+      "label": "COI",
+      "properties": {}
+    },
+    {
+      "id": "kpi_CFA",
+      "type": "KPI",
+      "label": "CFA",
+      "properties": {}
+    },
+    {
+      "id": "FIDIC_Payment_2",
+      "type": "Clause",
+      "label": "Application for Interim Payment",
+      "properties": {
+        "clause_type": "payment",
+        "clause_ref": "14.3"
+      }
+    },
+    {
+      "id": "friction_Information Opacity",
+      "type": "Friction",
+      "label": "Information Opacity",
+      "properties": {}
+    },
+    {
+      "id": "FIDIC_Dispute_1",
+      "type": "Clause",
+      "label": "Claims For Payment and/or Extension of Time",
+      "properties": {
+        "clause_type": "dispute",
+        "clause_ref": "20.2"
+      }
+    },
+    {
+      "id": "friction_Dispute Latency",
+      "type": "Friction",
+      "label": "Dispute Latency",
+      "properties": {}
+    },
+    {
+      "id": "friction_Governance Rigidity",
+      "type": "Friction",
+      "label": "Governance Rigidity",
+      "properties": {}
+    },
+    {
+      "id": "kpi_SDI",
+      "type": "KPI",
+      "label": "SDI",
+      "properties": {}
+    },
+    {
+      "id": "kpi_DF",
+      "type": "KPI",
+      "label": "DF",
+      "properties": {}
+    },
+    {
+      "id": "AIA_Payment_1",
+      "type": "Clause",
+      "label": "Progress Payments",
+      "properties": {
+        "clause_type": "payment",
+        "clause_ref": "A201-9.7.1"
+      }
+    },
+    {
+      "id": "standard_AIA",
+      "type": "Standard Family",
+      "label": "AIA",
+      "properties": {}
+    },
+    {
+      "id": "AIA_Payment_2",
+      "type": "Clause",
+      "label": "Retainage",
+      "properties": {
+        "clause_type": "payment",
+        "clause_ref": "A201-9.7.2"
+      }
+    },
+    {
+      "id": "AIA_Dispute_1",
+      "type": "Clause",
+      "label": "Initial Decision Maker",
+      "properties": {
+        "clause_type": "dispute",
+        "clause_ref": "A201-15.2"
+      }
+    },
+    {
+      "id": "AIA_Governance_1",
+      "type": "Clause",
+      "label": "Architect's Authority",
+      "properties": {
+        "clause_type": "governance",
+        "clause_ref": "A201-4.2"
+      }
+    },
+    {
+      "id": "Consensus_Payment_1",
+      "type": "Clause",
+      "label": "Payment Terms",
+      "properties": {
+        "clause_type": "payment",
+        "clause_ref": "C.1.1"
+      }
+    },
+    {
+      "id": "standard_Consensus",
+      "type": "Standard Family",
+      "label": "Consensus",
+      "properties": {}
+    },
+    {
+      "id": "Consensus_Dispute_1",
+      "type": "Clause",
+      "label": "Dispute Resolution",
+      "properties": {
+        "clause_type": "dispute",
+        "clause_ref": "C.2.1"
+      }
+    },
+    {
+      "id": "Bespoke_Payment_1",
+      "type": "Clause",
+      "label": "Custom Payment Terms",
+      "properties": {
+        "clause_type": "payment",
+        "clause_ref": "Custom-1"
+      }
+    },
+    {
+      "id": "standard_Bespoke",
+      "type": "Standard Family",
+      "label": "Bespoke",
+      "properties": {}
+    },
+    {
+      "id": "Bespoke_Governance_1",
+      "type": "Clause",
+      "label": "Custom Governance",
+      "properties": {
+        "clause_type": "governance",
+        "clause_ref": "Custom-2"
+      }
+    },
+    {
+      "id": "FIDIC_Governance_1",
+      "type": "Clause",
+      "label": "Engineer's Duties and Authority",
+      "properties": {
+        "clause_type": "governance",
+        "clause_ref": "3.1"
+      }
+    },
+    {
+      "id": "FIDIC_Information_1",
+      "type": "Clause",
+      "label": "Reports",
+      "properties": {
+        "clause_type": "information",
+        "clause_ref": "4.20"
+      }
+    },
+    {
+      "id": "AIA_Information_1",
+      "type": "Clause",
+      "label": "Shop Drawings, Product Data and Samples",
+      "properties": {
+        "clause_type": "information",
+        "clause_ref": "A201-3.2"
+      }
+    },
+    {
+      "id": "FIDIC_Schedule_1",
+      "type": "Clause",
+      "label": "Time for Completion",
+      "properties": {
+        "clause_type": "schedule",
+        "clause_ref": "8.2"
+      }
+    },
+    {
+      "id": "friction_Schedule Rigidity",
+      "type": "Friction",
+      "label": "Schedule Rigidity",
+      "properties": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": "FIDIC_Payment_1",
+      "target": "standard_FIDIC",
+      "type": "belongs_to"
+    },
+    {
+      "source": "FIDIC_Payment_1",
+      "target": "friction_Payment Friction",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "FIDIC_Payment_2",
+      "target": "friction_Payment Friction",
+      "type": "has_friction"
+    },
+    {
+      "source": "FIDIC_Payment_2",
+      "target": "friction_Information Opacity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Information Opacity",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "FIDIC_Dispute_1",
+      "target": "friction_Dispute Latency",
+      "type": "has_friction"
+    },
+    {
+      "source": "FIDIC_Dispute_1",
+      "target": "friction_Governance Rigidity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Dispute Latency",
+      "target": "kpi_SDI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_SDI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Dispute Latency",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "AIA_Payment_1",
+      "target": "standard_AIA",
+      "type": "belongs_to"
+    },
+    {
+      "source": "AIA_Payment_1",
+      "target": "friction_Payment Friction",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "AIA_Payment_2",
+      "target": "friction_Payment Friction",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "AIA_Dispute_1",
+      "target": "friction_Dispute Latency",
+      "type": "has_friction"
+    },
+    {
+      "source": "AIA_Dispute_1",
+      "target": "friction_Governance Rigidity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Dispute Latency",
+      "target": "kpi_SDI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_SDI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Dispute Latency",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "AIA_Governance_1",
+      "target": "friction_Governance Rigidity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "Consensus_Payment_1",
+      "target": "standard_Consensus",
+      "type": "belongs_to"
+    },
+    {
+      "source": "Consensus_Payment_1",
+      "target": "friction_Payment Friction",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "Consensus_Dispute_1",
+      "target": "friction_Dispute Latency",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Dispute Latency",
+      "target": "kpi_SDI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Dispute Latency",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "Bespoke_Payment_1",
+      "target": "standard_Bespoke",
+      "type": "belongs_to"
+    },
+    {
+      "source": "Bespoke_Payment_1",
+      "target": "friction_Payment Friction",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Payment Friction",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "Bespoke_Governance_1",
+      "target": "friction_Governance Rigidity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "FIDIC_Governance_1",
+      "target": "friction_Governance Rigidity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_COI",
+      "type": "impacts"
+    },
+    {
+      "source": "friction_Governance Rigidity",
+      "target": "kpi_DF",
+      "type": "impacts"
+    },
+    {
+      "source": "FIDIC_Information_1",
+      "target": "friction_Information Opacity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Information Opacity",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "AIA_Information_1",
+      "target": "friction_Information Opacity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Information Opacity",
+      "target": "kpi_CFA",
+      "type": "impacts"
+    },
+    {
+      "source": "FIDIC_Schedule_1",
+      "target": "friction_Schedule Rigidity",
+      "type": "has_friction"
+    },
+    {
+      "source": "friction_Schedule Rigidity",
+      "target": "kpi_SDI",
+      "type": "impacts"
+    }
+  ],
+  "metadata": {
+    "total_nodes": 28,
+    "total_edges": 52,
+    "node_types": [
+      "KPI",
+      "Friction",
+      "Standard Family",
+      "Clause"
+    ],
+    "edge_types": [
+      "belongs_to",
+      "impacts",
+      "has_friction"
+    ]
+  }
+}

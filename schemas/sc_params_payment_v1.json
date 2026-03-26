@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "description": "Smart contract parameters for payment clause",
+  "properties": {
+    "contract_address": {
+      "type": "string",
+      "description": "Address of the main contract"
+    },
+    "payment_schedule": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "milestone_id": {"type": "string"},
+          "amount": {"type": "number"},
+          "due_timestamp": {"type": "integer"}
+        }
+      }
+    },
+    "late_fee_rate_bps": {
+      "type": "integer",
+      "description": "Late payment fee rate in basis points"
+    },
+    "payment_token_address": {
+      "type": "string",
+      "description": "ERC20 token address for payments"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+

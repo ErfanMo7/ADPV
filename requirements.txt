@@ -1,0 +1,18 @@
+# Core dependencies
+pdfplumber>=0.10.0  # PDF text extraction
+chromadb>=0.4.0  # Vector store
+sentence-transformers>=2.2.0  # Embeddings
+numpy>=1.24.0  # Required by sentence-transformers
+openai>=1.0.0  # LLM API client
+
+# API dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# For development/testing (optional):
+# pytest>=7.0.0
+# black>=23.0.0
+# mypy>=1.0.0
+
+

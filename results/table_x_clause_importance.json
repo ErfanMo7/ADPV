@@ -1,0 +1,144 @@
+{
+  "UF-642_GC_Executed-1": [
+    {
+      "clause_id": "UF-642_GC_Executed-1__5.2__9",
+      "category": "payment",
+      "importance": 0.018,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-642_GC_Executed-1__5.3__10",
+      "category": "payment",
+      "importance": 0.018,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-642_GC_Executed-1__333__42",
+      "category": "payment",
+      "importance": 0.018,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-642_GC_Executed-1__416__56",
+      "category": "payment",
+      "importance": 0.018,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-642_GC_Executed-1__30__87",
+      "category": "payment",
+      "importance": 0.018,
+      "dominant_kpi": "COI"
+    }
+  ],
+  "UF-638_SHCC_AE_signed_contract-1": [
+    {
+      "clause_id": "UF-638_SHCC_AE_signed_contract-1__2.8.8__47",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_AE_signed_contract-1__8.4__112",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_AE_signed_contract-1__10.1.4.1__116",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_AE_signed_contract-1__10.2__118",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_AE_signed_contract-1__10.3__119",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    }
+  ],
+  "UF-373_Collection_DB_Services-2": [
+    {
+      "clause_id": "UF-373_Collection_DB_Services-2__6.3.4__88",
+      "category": "payment",
+      "importance": 0.016,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-373_Collection_DB_Services-2__7.2__104",
+      "category": "payment",
+      "importance": 0.016,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-373_Collection_DB_Services-2__7__106",
+      "category": "payment",
+      "importance": 0.016,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-373_Collection_DB_Services-2__7__110",
+      "category": "payment",
+      "importance": 0.016,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-373_Collection_DB_Services-2__7.3__111",
+      "category": "payment",
+      "importance": 0.016,
+      "dominant_kpi": "COI"
+    }
+  ],
+  "UF-638_SHCC_CM_signed_contract": [
+    {
+      "clause_id": "UF-638_SHCC_CM_signed_contract__245__4",
+      "category": "payment",
+      "importance": 0.595,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_CM_signed_contract__1.2__2",
+      "category": "schedule",
+      "importance": 0.0,
+      "dominant_kpi": "N/A"
+    }
+  ],
+  "UF-638_SHCC_Cx_signed_contract-1": [
+    {
+      "clause_id": "UF-638_SHCC_Cx_signed_contract-1__5.2__44",
+      "category": "payment",
+      "importance": 0.026,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_Cx_signed_contract-1__705__92",
+      "category": "payment",
+      "importance": 0.026,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_Cx_signed_contract-1__5.1__43",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_Cx_signed_contract-1__5.5__47",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    },
+    {
+      "clause_id": "UF-638_SHCC_Cx_signed_contract-1__6.4__51",
+      "category": "payment",
+      "importance": 0.022,
+      "dominant_kpi": "COI"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "clause_type": {
+      "type": "string",
+      "description": "Type of clause (e.g., 'payment')"
+    },
+    "payment_terms": {
+      "type": "string",
+      "description": "Payment terms description"
+    },
+    "payment_schedule": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "milestone": {"type": "string"},
+          "percentage": {"type": "number"},
+          "due_days": {"type": "integer"}
+        }
+      }
+    },
+    "late_payment_penalty": {
+      "type": "object",
+      "properties": {
+        "rate": {"type": "number"},
+        "calculation_method": {"type": "string"}
+      }
+    }
+  },
+  "required": ["clause_type", "payment_terms"]
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,18 @@
+.env
+venv/
+venv 2/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+.npm-cache/
+dist/
+frontend/dist/
+frontend/node_modules/
+netlify-prototype/
+*.log
+.DS_Store
+controlled-ai-contract-intelligence/
+chroma/

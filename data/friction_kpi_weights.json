@@ -1,0 +1,34 @@
+{
+  "Payment Friction": {
+    "COI": 0.40,
+    "SDI": 0.25,
+    "CFA": -0.93,
+    "DF": 0.10
+  },
+  "Governance Rigidity": {
+    "COI": 0.36,
+    "SDI": 0.15,
+    "CFA": -0.10,
+    "DF": 0.46
+  },
+  "Dispute Latency": {
+    "COI": 0.15,
+    "SDI": 0.16,
+    "CFA": -0.05,
+    "DF": 0.89
+  },
+  "Information Opacity": {
+    "COI": 0.25,
+    "SDI": 0.10,
+    "CFA": -0.20,
+    "DF": 0.30
+  }
+}
+
+
+
+
+
+
+
+

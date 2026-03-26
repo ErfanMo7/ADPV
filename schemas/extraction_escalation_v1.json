@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "properties": {
+    "clause_type": {
+      "type": "string",
+      "description": "Type of clause (e.g., 'escalation')"
+    },
+    "adjustment_frequency": {
+      "type": "string",
+      "description": "How often the price is adjusted (e.g., 'quarterly', 'annually')"
+    },
+    "index_type": {
+      "type": "string",
+      "description": "Type of index used (e.g., 'CPI', 'PPI', 'custom')"
+    },
+    "base_rate": {
+      "type": "number",
+      "description": "Base adjustment rate as decimal (e.g., 0.025 for 2.5%)"
+    },
+    "base_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Base date for calculations"
+    },
+    "capping": {
+      "type": "object",
+      "properties": {
+        "has_cap": {"type": "boolean"},
+        "max_adjustment": {"type": "number"}
+      }
+    }
+  },
+  "required": ["clause_type", "adjustment_frequency"]
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,28 @@
+Netlify prototype (static UI only)
+==================================
+
+This folder is ready to drag-and-drop into Netlify:
+  https://app.netlify.com/drop
+
+Or use Netlify CLI from this directory:
+  npx netlify deploy --prod --dir .
+
+SPA routing: _redirects sends all paths to index.html.
+
+API backend
+-----------
+The app calls the FastAPI backend. By default the build uses http://localhost:8002.
+
+To point the UI at a deployed API, rebuild from frontend/ with:
+
+  VITE_API_BASE=https://your-api.example.com npm run build
+
+Then run the build script again to refresh this folder.
+
+Regenerate this folder from the repo root:
+
+  ./scripts/build_netlify_prototype.sh
+
+Optional (with API URL):
+
+  VITE_API_BASE=https://your-api.example.com ./scripts/build_netlify_prototype.sh

@@ -1,0 +1,34 @@
+{
+  "templates": [
+    {
+      "id": "PAYMENT_ESCROW_V1",
+      "clause_type": "payment",
+      "title": "Milestone-based Escrow Payment",
+      "text": "// Escrow-based milestone payment\npragma solidity ^0.8.20;\n\ncontract EscrowPayments {\n    address public employer;\n    address public contractor;\n\n    struct Milestone {\n        uint256 amount;\n        uint256 dueTimestamp;\n        bool released;\n    }\n\n    Milestone[] public milestones;\n\n    constructor(address _contractor) payable {\n        employer = msg.sender;\n        contractor = _contractor;\n    }\n\n    function addMilestone(uint256 _amount, uint256 _dueTimestamp) external {\n        require(msg.sender == employer, \"Only employer\");\n        milestones.push(Milestone({amount: _amount, dueTimestamp: _dueTimestamp, released: false}));\n    }\n\n    function releaseMilestone(uint256 index) external {\n        require(msg.sender == employer, \"Only employer\");\n        Milestone storage m = milestones[index];\n        require(!m.released, \"Already released\");\n        require(block.timestamp >= m.dueTimestamp, \"Too early\");\n        m.released = true;\n        payable(contractor).transfer(m.amount);\n    }\n}\n",
+      "metadata": {
+        "description": "Simple milestone-based escrow payments between employer and contractor.",
+        "kpis_impacted": ["CFA", "COI"],
+        "frictions": ["Payment Friction"]
+      }
+    },
+    {
+      "id": "PAYMENT_LATE_FEE_V1",
+      "clause_type": "payment",
+      "title": "Late Payment with Penalty Interest",
+      "text": "// Late payment handling with penalty interest\npragma solidity ^0.8.20;\n\ncontract LatePaymentWithInterest {\n    address public employer;\n    address public contractor;\n\n    uint256 public invoiceAmount;\n    uint256 public dueTimestamp;\n    uint256 public annualInterestBps; // e.g., 500 = 5%\n\n    constructor(address _contractor, uint256 _annualInterestBps) payable {\n        employer = msg.sender;\n        contractor = _contractor;\n        annualInterestBps = _annualInterestBps;\n    }\n\n    function issueInvoice(uint256 _amount, uint256 _dueTimestamp) external {\n        require(msg.sender == employer, \"Only employer\");\n        invoiceAmount = _amount;\n        dueTimestamp = _dueTimestamp;\n    }\n\n    function pay() external payable {\n        require(msg.sender == employer, \"Only employer\");\n        require(invoiceAmount > 0, \"No invoice\");\n        require(msg.value >= amountDue(), \"Insufficient payment\");\n        payable(contractor).transfer(msg.value);\n        invoiceAmount = 0;\n    }\n\n    function amountDue() public view returns (uint256) {\n        if (block.timestamp <= dueTimestamp) {\n            return invoiceAmount;\n        }\n        uint256 daysLate = (block.timestamp - dueTimestamp) / 1 days;\n        uint256 interest = (invoiceAmount * annualInterestBps * daysLate) / (36500);\n        return invoiceAmount + interest;\n    }\n}\n",
+      "metadata": {
+        "description": "Single-invoice late payment with penalty interest based on delay days.",
+        "kpis_impacted": ["CFA", "COI"],
+        "frictions": ["Payment Friction"]
+      }
+    }
+  ]
+}
+
+
+
+
+
+
+
+
