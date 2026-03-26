@@ -102,7 +102,6 @@ def build_graph(records: List[Dict[str, Any]]) -> Tuple[List[Dict[str, str]], Li
 
 
 def write_mermaid(nodes: List[Dict[str, str]], edges: List[Dict[str, str]], output_path: Path) -> None:
-    id_to_label = {n["id"]: n["label"] for n in nodes}
     lines = ["flowchart LR"]
     for n in nodes:
         lines.append(f'  {n["id"]}["{n["type"]}: {n["label"]}"]')

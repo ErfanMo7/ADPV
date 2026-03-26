@@ -1,0 +1,60 @@
+@prefix ex: <https://example.org/controlled-ai#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Clause_UF_642_GC_Executed_1__5_2_9__47 a ex:Clause ;
+    rdfs:label "UF-642_GC_Executed-1__5.2.9__47" ;
+    ex:belongs_to ex:Category_payment ;
+    ex:impacts ex:KPI_CFA,
+        ex:KPI_COI,
+        ex:KPI_SDI .
+
+ex:Clause_UF_642_GC_Executed_1__7_1_1__72 a ex:Clause ;
+    rdfs:label "UF-642_GC_Executed-1__7.1.1__72" ;
+    ex:aligns_with ex:Standard_Change_governance___notice_requirement ;
+    ex:belongs_to ex:Category_change_orders ;
+    ex:has_discrepancy ex:Discrepancy_missing_UF_642_GC_Executed_1__7_1_1__72_1 ;
+    ex:impacts ex:KPI_COI,
+        ex:KPI_DF,
+        ex:KPI_SDI .
+
+ex:Clause_UF_642_GC_Executed_1__8_3_1__89 a ex:Clause ;
+    rdfs:label "UF-642_GC_Executed-1__8.3.1__89" ;
+    ex:aligns_with ex:Standard_Schedule_control_requirement ;
+    ex:belongs_to ex:Category_schedule ;
+    ex:has_discrepancy ex:Discrepancy_ambiguous_UF_642_GC_Executed_1__8_3_1__89_1 ;
+    ex:impacts ex:KPI_COI,
+        ex:KPI_SDI .
+
+ex:Category_change_orders a ex:Category ;
+    rdfs:label "change_orders" .
+
+ex:Category_payment a ex:Category ;
+    rdfs:label "payment" .
+
+ex:Category_schedule a ex:Category ;
+    rdfs:label "schedule" .
+
+ex:Discrepancy_ambiguous_UF_642_GC_Executed_1__8_3_1__89_1 a ex:Discrepancy ;
+    rdfs:label "ambiguous" .
+
+ex:Discrepancy_missing_UF_642_GC_Executed_1__7_1_1__72_1 a ex:Discrepancy ;
+    rdfs:label "missing" .
+
+ex:KPI_CFA a ex:KPI ;
+    rdfs:label "CFA" .
+
+ex:KPI_DF a ex:KPI ;
+    rdfs:label "DF" .
+
+ex:Standard_Change_governance___notice_requirement a ex:Standard ;
+    rdfs:label "Change governance / notice requirement" .
+
+ex:Standard_Schedule_control_requirement a ex:Standard ;
+    rdfs:label "Schedule control requirement" .
+
+ex:KPI_COI a ex:KPI ;
+    rdfs:label "COI" .
+
+ex:KPI_SDI a ex:KPI ;
+    rdfs:label "SDI" .
+

@@ -1,0 +1,31 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ex: <https://example.org/controlled-ai#> .
+
+ex:ClauseShape
+    a sh:NodeShape ;
+    sh:targetClass ex:Clause ;
+    sh:property [
+        sh:path ex:belongs_to ;
+        sh:minCount 1 ;
+        sh:class ex:Category ;
+    ] ;
+    sh:property [
+        sh:path ex:impacts ;
+        sh:minCount 1 ;
+        sh:class ex:KPI ;
+    ] ;
+    sh:property [
+        sh:path ex:aligns_with ;
+        sh:maxCount 1 ;
+        sh:class ex:Standard ;
+    ] .
+
+ex:DiscrepancyShape
+    a sh:NodeShape ;
+    sh:targetClass ex:Discrepancy ;
+    sh:property [
+        sh:path [ sh:inversePath ex:has_discrepancy ] ;
+        sh:minCount 1 ;
+        sh:class ex:Clause ;
+    ] .
+
