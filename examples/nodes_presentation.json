@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Clause_1",
+    "type": "Clause",
+    "label": "UF-642_GC_Executed-1__5.2.9__47"
+  },
+  {
+    "id": "Category_1",
+    "type": "Category",
+    "label": "payment"
+  },
+  {
+    "id": "KPI_COI",
+    "type": "KPI",
+    "label": "COI"
+  },
+  {
+    "id": "KPI_SDI",
+    "type": "KPI",
+    "label": "SDI"
+  },
+  {
+    "id": "KPI_CFA",
+    "type": "KPI",
+    "label": "CFA"
+  },
+  {
+    "id": "Clause_2",
+    "type": "Clause",
+    "label": "UF-642_GC_Executed-1__7.1.1__72"
+  },
+  {
+    "id": "Category_2",
+    "type": "Category",
+    "label": "change_orders"
+  },
+  {
+    "id": "KPI_DF",
+    "type": "KPI",
+    "label": "DF"
+  },
+  {
+    "id": "Discrepancy_1",
+    "type": "Discrepancy",
+    "label": "missing (sev=0.66)"
+  },
+  {
+    "id": "Standard_1",
+    "type": "Standard",
+    "label": "Change governance / notice requirement"
+  },
+  {
+    "id": "Clause_3",
+    "type": "Clause",
+    "label": "UF-642_GC_Executed-1__8.3.1__89"
+  },
+  {
+    "id": "Category_3",
+    "type": "Category",
+    "label": "schedule"
+  },
+  {
+    "id": "Discrepancy_2",
+    "type": "Discrepancy",
+    "label": "ambiguous (sev=0.55)"
+  },
+  {
+    "id": "Standard_2",
+    "type": "Standard",
+    "label": "Schedule control requirement"
+  }
+]

@@ -1,0 +1,30 @@
+flowchart LR
+  Clause_1["Clause: UF-642_GC_Executed-1__5.2.9__47"]
+  Category_1["Category: payment"]
+  KPI_COI["KPI: COI"]
+  KPI_SDI["KPI: SDI"]
+  KPI_CFA["KPI: CFA"]
+  Clause_2["Clause: UF-642_GC_Executed-1__7.1.1__72"]
+  Category_2["Category: change_orders"]
+  KPI_DF["KPI: DF"]
+  Discrepancy_1["Discrepancy: missing (sev=0.66)"]
+  Standard_1["Standard: Change governance / notice requirement"]
+  Clause_3["Clause: UF-642_GC_Executed-1__8.3.1__89"]
+  Category_3["Category: schedule"]
+  Discrepancy_2["Discrepancy: ambiguous (sev=0.55)"]
+  Standard_2["Standard: Schedule control requirement"]
+  Clause_1 -- belongs_to --> Category_1
+  Clause_1 -- impacts --> KPI_COI
+  Clause_1 -- impacts --> KPI_SDI
+  Clause_1 -- impacts --> KPI_CFA
+  Clause_2 -- belongs_to --> Category_2
+  Clause_2 -- impacts --> KPI_COI
+  Clause_2 -- impacts --> KPI_SDI
+  Clause_2 -- impacts --> KPI_DF
+  Clause_2 -- has_discrepancy --> Discrepancy_1
+  Clause_2 -- aligns_with --> Standard_1
+  Clause_3 -- belongs_to --> Category_3
+  Clause_3 -- impacts --> KPI_SDI
+  Clause_3 -- impacts --> KPI_COI
+  Clause_3 -- has_discrepancy --> Discrepancy_2
+  Clause_3 -- aligns_with --> Standard_2

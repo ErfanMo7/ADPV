@@ -28,6 +28,9 @@ See `docs/architecture.svg` (and `docs/architecture.md` for mermaid).
 - `scripts/generate_results_figures.py`  
   Generates concise reviewer-facing figures from the sample outputs.
 
+- `scripts/export_graph_example.py`  
+  Exports a lightweight graph view (`nodes.json`, `edges.json`) from structured pipeline outputs.
+
 - `scripts/_core.py`  
   Shared pipeline primitives: taxonomy mapping, importance scoring, KPI scoring.
 
@@ -49,6 +52,7 @@ See `docs/architecture.svg` (and `docs/architecture.md` for mermaid).
 - Discrepancy output: `examples/sample_output.json`
 - Robustness summary: `examples/robustness_summary.json` (generated script output)
 - Validation summary: `examples/validation_summary.json` (generated script output)
+- Graph nodes/edges: `examples/nodes.json`, `examples/edges.json` (generated script output)
 
 ## Quick start
 
@@ -61,9 +65,31 @@ python scripts/run_discrepancy_pipeline.py
 python scripts/evaluate_ranking_robustness.py
 python scripts/validate_kpi_scores.py
 python scripts/generate_results_figures.py
+python scripts/export_graph_example.py
 ```
 
 Generated visuals are written to `docs/`.
+
+## Knowledge Graph Integration
+
+The current pipeline already emits structured outputs that are graph-ready.  
+In this repository, clauses, categories, KPIs, standards references, and discrepancies can be represented as graph entities and relationships without introducing a full graph database stack.
+
+Lightweight graph mapping used here:
+
+- **Nodes:** `Clause`, `Category`, `KPI`, `Standard` (from `standard_source`), `Discrepancy`
+- **Edges:**  
+  - `Clause -> belongs_to -> Category`  
+  - `Clause -> impacts -> KPI`  
+  - `Clause -> aligns_with -> Standard` (when standard reference exists)  
+  - `Clause -> has_discrepancy -> Discrepancy`
+
+The script `scripts/export_graph_example.py` demonstrates this mapping by exporting:
+- `examples/nodes.json`
+- `examples/edges.json`
+- `docs/sample_clause_graph.mmd` (quick visualization)
+
+This is intentionally a lightweight integration layer that shows entity-relationship thinking and controlled structure, not a full production knowledge graph platform.
 
 ## Note
 

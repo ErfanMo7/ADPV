@@ -1,0 +1,77 @@
+[
+  {
+    "source": "Clause_UF_642_GC_Executed_1__5_2_9__47",
+    "target": "Category_payment",
+    "type": "belongs_to"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__5_2_9__47",
+    "target": "KPI_COI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__5_2_9__47",
+    "target": "KPI_SDI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__5_2_9__47",
+    "target": "KPI_CFA",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__7_1_1__72",
+    "target": "Category_change_orders",
+    "type": "belongs_to"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__7_1_1__72",
+    "target": "KPI_COI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__7_1_1__72",
+    "target": "KPI_SDI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__7_1_1__72",
+    "target": "KPI_DF",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__7_1_1__72",
+    "target": "Discrepancy_missing_UF_642_GC_Executed_1__7_1_1__72_1",
+    "type": "has_discrepancy"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__7_1_1__72",
+    "target": "Standard_Change_governance___notice_requirement",
+    "type": "aligns_with"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__8_3_1__89",
+    "target": "Category_schedule",
+    "type": "belongs_to"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__8_3_1__89",
+    "target": "KPI_SDI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__8_3_1__89",
+    "target": "KPI_COI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__8_3_1__89",
+    "target": "Discrepancy_ambiguous_UF_642_GC_Executed_1__8_3_1__89_1",
+    "type": "has_discrepancy"
+  },
+  {
+    "source": "Clause_UF_642_GC_Executed_1__8_3_1__89",
+    "target": "Standard_Schedule_control_requirement",
+    "type": "aligns_with"
+  }
+]

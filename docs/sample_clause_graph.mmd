@@ -1,0 +1,30 @@
+flowchart LR
+  Clause_UF_642_GC_Executed_1__5_2_9__47["Clause: UF-642_GC_Executed-1__5.2.9__47"]
+  Category_payment["Category: payment"]
+  KPI_COI["KPI: COI"]
+  KPI_SDI["KPI: SDI"]
+  KPI_CFA["KPI: CFA"]
+  Clause_UF_642_GC_Executed_1__7_1_1__72["Clause: UF-642_GC_Executed-1__7.1.1__72"]
+  Category_change_orders["Category: change_orders"]
+  KPI_DF["KPI: DF"]
+  Discrepancy_missing_UF_642_GC_Executed_1__7_1_1__72_1["Discrepancy: missing"]
+  Standard_Change_governance___notice_requirement["Standard: Change governance / notice requirement"]
+  Clause_UF_642_GC_Executed_1__8_3_1__89["Clause: UF-642_GC_Executed-1__8.3.1__89"]
+  Category_schedule["Category: schedule"]
+  Discrepancy_ambiguous_UF_642_GC_Executed_1__8_3_1__89_1["Discrepancy: ambiguous"]
+  Standard_Schedule_control_requirement["Standard: Schedule control requirement"]
+  Clause_UF_642_GC_Executed_1__5_2_9__47 -- belongs_to --> Category_payment
+  Clause_UF_642_GC_Executed_1__5_2_9__47 -- impacts --> KPI_COI
+  Clause_UF_642_GC_Executed_1__5_2_9__47 -- impacts --> KPI_SDI
+  Clause_UF_642_GC_Executed_1__5_2_9__47 -- impacts --> KPI_CFA
+  Clause_UF_642_GC_Executed_1__7_1_1__72 -- belongs_to --> Category_change_orders
+  Clause_UF_642_GC_Executed_1__7_1_1__72 -- impacts --> KPI_COI
+  Clause_UF_642_GC_Executed_1__7_1_1__72 -- impacts --> KPI_SDI
+  Clause_UF_642_GC_Executed_1__7_1_1__72 -- impacts --> KPI_DF
+  Clause_UF_642_GC_Executed_1__7_1_1__72 -- has_discrepancy --> Discrepancy_missing_UF_642_GC_Executed_1__7_1_1__72_1
+  Clause_UF_642_GC_Executed_1__7_1_1__72 -- aligns_with --> Standard_Change_governance___notice_requirement
+  Clause_UF_642_GC_Executed_1__8_3_1__89 -- belongs_to --> Category_schedule
+  Clause_UF_642_GC_Executed_1__8_3_1__89 -- impacts --> KPI_SDI
+  Clause_UF_642_GC_Executed_1__8_3_1__89 -- impacts --> KPI_COI
+  Clause_UF_642_GC_Executed_1__8_3_1__89 -- has_discrepancy --> Discrepancy_ambiguous_UF_642_GC_Executed_1__8_3_1__89_1
+  Clause_UF_642_GC_Executed_1__8_3_1__89 -- aligns_with --> Standard_Schedule_control_requirement

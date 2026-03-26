@@ -1,0 +1,77 @@
+[
+  {
+    "source": "Clause_1",
+    "target": "Category_1",
+    "type": "belongs_to"
+  },
+  {
+    "source": "Clause_1",
+    "target": "KPI_COI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_1",
+    "target": "KPI_SDI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_1",
+    "target": "KPI_CFA",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_2",
+    "target": "Category_2",
+    "type": "belongs_to"
+  },
+  {
+    "source": "Clause_2",
+    "target": "KPI_COI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_2",
+    "target": "KPI_SDI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_2",
+    "target": "KPI_DF",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_2",
+    "target": "Discrepancy_1",
+    "type": "has_discrepancy"
+  },
+  {
+    "source": "Clause_2",
+    "target": "Standard_1",
+    "type": "aligns_with"
+  },
+  {
+    "source": "Clause_3",
+    "target": "Category_3",
+    "type": "belongs_to"
+  },
+  {
+    "source": "Clause_3",
+    "target": "KPI_SDI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_3",
+    "target": "KPI_COI",
+    "type": "impacts"
+  },
+  {
+    "source": "Clause_3",
+    "target": "Discrepancy_2",
+    "type": "has_discrepancy"
+  },
+  {
+    "source": "Clause_3",
+    "target": "Standard_2",
+    "type": "aligns_with"
+  }
+]

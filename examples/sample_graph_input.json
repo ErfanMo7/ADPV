@@ -1,0 +1,25 @@
+[
+  {
+    "clause_id": "UF-642_GC_Executed-1__7.1.1__72",
+    "category": "change_orders",
+    "related_standard": "Change governance / notice requirement",
+    "impacted_kpis": ["COI", "SDI", "DF"],
+    "discrepancy": {
+      "type": "missing",
+      "severity": 0.66,
+      "reason": "No explicit approval or notice gate found."
+    }
+  },
+  {
+    "clause_id": "UF-642_GC_Executed-1__8.3.1__89",
+    "category": "schedule",
+    "related_standard": "Schedule control requirement",
+    "impacted_kpis": ["SDI", "COI"],
+    "discrepancy": {
+      "type": "ambiguous",
+      "severity": 0.55,
+      "reason": "Schedule obligations are underspecified."
+    }
+  }
+]
+
